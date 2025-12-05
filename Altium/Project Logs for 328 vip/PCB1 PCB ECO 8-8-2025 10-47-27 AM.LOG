@@ -1,0 +1,114 @@
+Removed Pin From Net: NetName=NetLED?_1 Pin=LED?-1
+Removed Pin From Net: NetName=GND Pin=LED?-2
+Removed Pin From Net: NetName=NetLED?_1 Pin=R-1
+Removed Pin From Net: NetName=GND Pin=SW?-1
+Removed Member From Class: ClassName=Sheet1 Member=R
+Change Component Comment : Designator=R? Old Comment=1k New Comment=330
+Change Component Designator: OldDesignator=CON1 NewDesignator=COM 5V
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAP-ALU-SMD-5.5x5.5)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "POLAR0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Component: Designator=LED?(LED-5-RED)
+Add component (AddParameter): Name = "Value"; Value = "LED 3 ly Single Colour"; VariantName = "[No Variations]"
+Added Component: Designator=R?(SM-RES-1206)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=SW?(SW1-SMD)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=  (CAP-ALU-SMD-5.5x5.5)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "POLAR0.8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=U?(32MS1_MCH)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Microchip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ATMEGA328PB-MU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=X?(XTAL-RU49/4)
+Add component (AddParameter): Name = "Value"; Value = "4Mhz"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=  -2
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=VCC Pin=C?-1
+Added Pin To Net: NetName=DTR Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=VCC Pin=C?-2
+Added Pin To Net: NetName=NetLED?_1 Pin=LED?-1
+Added Pin To Net: NetName=GND Pin=LED?-2
+Added Pin To Net: NetName=NetLED?_1 Pin=R?-1
+Added Pin To Net: NetName=GND Pin=SW?-1
+Added Pin To Net: NetName=VCC Pin=U?-4
+Added Pin To Net: NetName=GND Pin=U?-5
+Added Pin To Net: NetName=D7 Pin=U?-11
+Added Pin To Net: NetName=D6 Pin=U?-12
+Added Pin To Net: NetName=D5 Pin=U?-13
+Added Pin To Net: NetName=D4 Pin=U?-14
+Added Pin To Net: NetName=E Pin=U?-15
+Added Pin To Net: NetName=RS Pin=U?-16
+Added Pin To Net: NetName=VCC Pin=U?-18
+Added Pin To Net: NetName=GND Pin=U?-21
+Added Pin To Net: NetName=I Pin=U?-23
+Added Pin To Net: NetName=U Pin=U?-24
+Added Pin To Net: NetName=Net  _1 Pin=  -1
+Added Pin To Net: NetName=Net  _1 Pin=COM 5V-1
+Added Pin To Net: NetName=Net  _1 Pin=IC1-1
+Added Net: Name=Net  _1
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=R?-1
+Added Pin To Net: NetName=NetC?_1 Pin=SW?-2
+Added Pin To Net: NetName=NetC?_1 Pin=U?-29
+Added Net: Name=NetC?_1
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetD?_1" already exists
+Added Pin To Net: NetName=NetR?_2 Pin=R?-2
+Added Pin To Net: NetName=NetR?_2 Pin=U?-17
+Added Net: Name=NetR?_2
+Added Pin To Net: NetName=RX0 Pin=U?-30
+Added Net: Name=RX0
+Added Pin To Net: NetName=TXI Pin=U?-31
+Added Net: Name=TXI
+Added Pin To Net: NetName=XOR Pin=IC?-3
+Added Pin To Net: NetName=XOR Pin=U?-1
+Added Net: Name=XOR
+Added Member To Class: ClassName=Sheet1 Member=Component C? 104
+Added Member To Class: ClassName=Sheet1 Member=Component C? 106
+Added Member To Class: ClassName=Sheet1 Member=Component C? 22pF
+Added Member To Class: ClassName=Sheet1 Member=Component C? CN-ALU-SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C? 104
+Added Member To Class: ClassName=Sheet1 Member=Component C? 22pF
+Added Member To Class: ClassName=Sheet1 Member=Component D? ZMM5231B-7
+Added Member To Class: ClassName=Sheet1 Member=Component D? ZMM5231B-7
+Added Member To Class: ClassName=Sheet1 Member=Component D? ZMM5231B-7
+Added Member To Class: ClassName=Sheet1 Member=Component R? 330
+Added Member To Class: ClassName=Sheet1 Member=Component R? 330
+Added Member To Class: ClassName=Sheet1 Member=Component R? 1k
+Added Member To Class: ClassName=Sheet1 Member=Component R? 1k
+Added Member To Class: ClassName=Sheet1 Member=Component R? 1k
+Added Member To Class: ClassName=Sheet1 Member=Component R? 1k
+Added Member To Class: ClassName=Sheet1 Member=Component    CN-ALU-SMD
+Added Member To Class: ClassName=Sheet1 Member=Component U? ATMEGA328PB-MU
+Added Member To Class: ClassName=Sheet1 Member=Component X? 16Mhz
